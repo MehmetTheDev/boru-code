@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" role="img" aria-label="Börü Code örnek oturumu">
+<rect width="820" height="470" rx="10" fill="#0d1117"/><path d="M0 40H820" stroke="#30363d"/>
+<text x="24" y="26" fill="#8b949e" font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="14">boru  ~/projem</text>
+<g font-family="Consolas,Menlo,DejaVu Sans Mono,monospace" font-size="15" xml:space="preserve">
+<text x="24" y="70"><tspan fill="#5cc8e8">börü&gt; </tspan><tspan fill="#e6edf3">topla fonksiyonu yanlış sonuç veriyor, düzelt</tspan></text>
+<text x="24" y="118"><tspan fill="#e6edf3">Dosyaya bakıyorum.</tspan></text>
+<text x="24" y="142"><tspan fill="#5cc8e8">● </tspan><tspan fill="#e6edf3" font-weight="bold">Oku</tspan><tspan fill="#e6edf3"> hesap.py</tspan></text>
+<text x="24" y="166"><tspan fill="#5cc8e8">● </tspan><tspan fill="#e6edf3" font-weight="bold">Düzenle</tspan><tspan fill="#e6edf3"> hesap.py</tspan></text>
+<text x="24" y="190"><tspan fill="#8b949e">   def topla(a, b):</tspan></text>
+<text x="24" y="214"><tspan fill="#ff8b81">  -    return a - b</tspan></text>
+<text x="24" y="238"><tspan fill="#7ee787">  +    return a + b</tspan></text>
+<text x="24" y="262"><tspan fill="#e3b341" font-weight="bold">Bu değişikliği yapayım mı?</tspan></text>
+<text x="24" y="286"><tspan fill="#8b949e">  [e]vet  [h]ayır  [s] bu oturumda düzenlemeleri sorma</tspan></text>
+<text x="24" y="310"><tspan fill="#e6edf3">  &gt; e</tspan></text>
+<text x="24" y="334"><tspan fill="#5cc8e8">● </tspan><tspan fill="#e6edf3" font-weight="bold">Çalıştır</tspan><tspan fill="#e6edf3"> python hesap.py</tspan></text>
+<text x="24" y="358"><tspan fill="#8b949e">  │ exit code 0</tspan></text>
+<text x="24" y="382"><tspan fill="#8b949e">  │ 5</tspan></text>
+<text x="24" y="430"><tspan fill="#e6edf3" font-weight="bold">Düzeldi.</tspan><tspan fill="#e6edf3"> topla artık çıkarma değil toplama yapıyor. Sonuç: 5</tspan></text>
+</g></svg>

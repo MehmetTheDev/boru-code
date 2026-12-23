@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boru-code"
+version = "0.1.0"
+description = "Yerli, hafif, açık kaynak kod ajanı"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "MehmetTheDev" }]
+keywords = ["coding-agent", "turkish", "cli", "groq", "gemini", "ollama"]
+dependencies = []
+
+[project.scripts]
+boru = "boru.cli:ana"
+
+[tool.setuptools]
+packages = ["boru"]
+
+[tool.setuptools.package-data]
+boru = ["web/*"]

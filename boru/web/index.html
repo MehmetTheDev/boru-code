@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="sistem">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Börü Code</title>
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/stil.css">
+</head>
+<body>
+<aside id="yan">
+  <div class="marka"><img src="/logo.svg" alt="" width="22" height="22"><span>Börü Code</span></div>
+  <button id="yeni" class="genis">Yeni konuşma</button>
+  <button id="devam" class="genis" hidden>Son konuşmaya devam et</button>
+  <h2>Projeler</h2>
+  <nav id="projeler"></nav>
+  <button id="klasorAc" class="baglanti">Klasör aç…</button>
+  <h2>Dosyalar</h2>
+  <input id="dosyaAra" type="search" placeholder="Dosya ara" aria-label="Dosya ara">
+  <div id="dosyalar"></div>
+  <label id="temaSatir">Tema<select id="tema">
+    <option value="sistem">Sisteme uy</option><option value="acik">Açık</option><option value="koyu">Koyu</option><option value="gece">Gece mavisi</option>
+  </select></label>
+</aside>
+<main>
+  <header>
+    <button id="menu" class="simge" aria-label="Yan menüyü aç">☰</button>
+    <div id="projeAdi"></div>
+    <div class="ara"></div>
+    <span id="sayac"></span>
+    <button id="farkGor">Son değişiklik</button>
+    <button id="geriAl">Geri al</button>
+    <button id="ayarAc">Ayarlar</button>
+  </header>
+  <div id="akis"><div id="konusma" aria-live="polite"></div></div>
+  <form id="yazma">
+    <div id="oneri" hidden></div>
+    <textarea id="metin" rows="1" placeholder="İstek yaz, @ ile dosya ekle" aria-label="İstek"></textarea>
+    <div class="alt">
+      <label class="gizliEtiket" for="mod">İzin modu</label>
+      <select id="mod"></select>
+      <button type="button" id="model" class="duz"></button>
+      <label class="onayKutu"><input type="checkbox" id="ogret"> Öğretici mod</label>
+      <div class="ara"></div>
+      <button type="button" id="dur" aria-label="Durdur" title="Durdur (Esc)" hidden><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="10" height="10" rx="1.500"/></svg></button>
+      <button type="submit" id="gonder" class="ana" aria-label="Gönder" title="Gönder (Enter)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14V2M3 7l5-5 5 5"/></svg></button>
+    </div>
+  </form>
+</main>
+<dialog id="ayar">
+  <form method="dialog" id="ayarForm">
+    <h1>Yapay zekâ seç</h1>
+    <div id="saglayicilar"></div>
+    <div id="alanlar">
+      <label id="adresAlan">Adres<input id="adres" autocomplete="off" spellcheck="false"></label>
+      <label id="anahtarAlan"><span>API anahtarı <a id="anahtarAl" target="_blank" rel="noopener noreferrer">Anahtar al</a></span>
+        <input id="anahtar" type="password" autocomplete="off" spellcheck="false"></label>
+      <button type="button" id="modelGetir">Modelleri getir</button>
+      <label id="modelAlan">Model<input id="modelAdi" list="modelListe" autocomplete="off" spellcheck="false"><datalist id="modelListe"></datalist></label>
+      <div id="modelSecenek"></div>
+      <details><summary>Token sınırları</summary>
+        <div class="ikili"><label>Gönderilecek en fazla<input id="baglam" type="number" min="500" max="2000000"></label>
+        <label>Yazabileceği en fazla<input id="cikti" type="number" min="500" max="2000000"></label></div></details>
+    </div>
+    <p id="ayarHata" class="hata" role="alert"></p>
+    <div class="dugmeler"><button type="button" class="kapat">Vazgeç</button><button type="button" id="ayarKaydet" class="ana">Kaydet</button></div>
+  </form>
+</dialog>
+<dialog id="klasor">
+  <h1>Proje klasörünü aç</h1>
+  <div class="yolSatir"><input id="yol" aria-label="Klasör yolu" spellcheck="false"><button id="yolGit">Git</button></div>
+  <div id="suruculer"></div>
+  <div id="altKlasorler"></div>
+  <p id="klasorHata" class="hata" role="alert"></p>
+  <div class="dugmeler"><button class="kapat">Vazgeç</button><button id="klasorSec" class="ana">Bu klasörü aç</button></div>
+</dialog>
+<dialog id="soru">
+  <h1 id="soruBaslik"></h1>
+  <div id="soruIcerik"></div>
+  <div class="dugmeler"><button class="kapat">Vazgeç</button><button id="soruEvet" class="ana">Geri al</button></div>
+</dialog>
+<div id="koptu" hidden><div><b>Börü Code kapandı.</b><p>Devam etmek için terminalde yeniden <code>boru</code> yaz.</p></div></div>
+<script src="/uygulama.js"></script>
+</body>
+</html>
